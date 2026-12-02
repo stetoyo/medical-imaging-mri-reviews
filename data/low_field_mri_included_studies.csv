@@ -1,0 +1,11 @@
+study,year,field_strength_t,architecture,task_category,primary_metric,limitation
+Man et al.,2023,0.055,DL-based reconstruction,Accelerated Acquisition & Reconstruction,"T1w 2.5 min / T2w 3.2 min 3D brain MRI",Limited clinical validation
+van Straten et al.,2026,0.047,ULF-ZS-SSL (Zero-Shot Self-Supervised),Accelerated Acquisition & Reconstruction,"Outperformed zero-filling & TV; 3x speedup (~3 min transfer)",Evaluated mainly on 47 mT single-coil system
+Iglesias et al.,2023,0.064,LF-SynthSR (CNN Super-Resolution),Enhancement & Morphometry,"r=0.85 (hippocampus), r=0.84 (thalamus), r=0.92 (cerebrum)",Only 11/24 paired scans met principal volumetric criteria
+Islam et al.,2023,0.064,LoHiResGAN (Image-to-Image Translation),Enhancement & Morphometry,"Improved SSIM/PSNR & morphometry across 33 brain regions",Requires paired LF/HF training data
+Lucas et al.,2025,0.064,LowGAN (Multi-sequence 3T Synthesis),Enhancement & MS Lesion Segmentation,"T1 SSIM 0.82->0.87; FLAIR SSIM 0.85->0.88; Lesion Dice 0.28->0.32 (p<0.001)",Lesion segmentation Dice remained low
+Islam et al.,2026,0.064,SynPoC (Adversarial Diffusion),Enhancement & Synthesis,"Multi-site cohort (n=180); improved anatomical clarity vs HF",Potential hallucinations near low-SNR boundaries
+Gopinath et al.,2026,0.064,Recon-any (3D U-Net),Quantitative Cortical Mapping,"Surface area r=0.96; GM volume r=0.93; Parcellation Dice=0.98; Thickness r=0.70",Cortical thickness degraded on anisotropic scans
+Bergsland et al.,2026,0.064,WMH-SynthSeg (DL Volumetry),Clinical Application (Severe MS),"Whole-brain/GM/thalamus group effects (partial eta^2=0.234-0.266)",Neck/shoulder spasms caused incomplete coverage in some scans
+Sorby-Adams et al.,2024,0.064,LF-SynthSR v2 + SynthSeg,Clinical Application (Alzheimer's),"Hippocampus r>0.83 & Dice>0.80 vs HF (v2 r=0.89 vs v1 r=0.70)",Agreement varied with isotropic <=3 mm vs anisotropic geometry
+Sorby-Adams et al.,2026,0.064,WMH-SynthSeg,Clinical Application (HIV),"Lower caudate/putamen/WM volumes in n=30 HIV cohort (p<0.05)",Small observational cohort; no longitudinal causality
